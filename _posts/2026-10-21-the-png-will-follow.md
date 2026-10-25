@@ -8,6 +8,9 @@ author: "Antonio Trento"
 date: "2026-10-21 09:00:00 +0200"
 permalink: "/en/blog/the-png-will-follow/"
 alt: "/it/blog/il-png-arriva-dopo/"
+image: /assets/images/blog/handoff-1600.webp
+image_small: /assets/images/blog/handoff-800.webp
+image_alt: "A paper bridge connects a closed project to an accessible screen."
 ---
 
 The message usually sounds reassuring: “I sent you the mockup.” The attachment exists, the filename looks plausible, and the deadline has been confirmed. Everything suggests that work can begin. Then you try to open it and discover a small gap in the handoff: the person who created the project has the software to read it. You mostly have an urgent need to understand what the project contains.

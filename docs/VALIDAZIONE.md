@@ -25,3 +25,16 @@ Verifica locale del 25 ottobre 2026, build Jekyll 4.3.4 in modalità produzione.
 Totale: 33.671 parole nel corpo Markdown degli articoli. Il conteggio non include il front matter. La procedura esatta è nel controllo ripetibile `scripts/check-site.py`.
 
 I test del sito verificano contenuti e navigazione, non certificano la compatibilità dell'app .bmpr: per quella valgono i risultati e i limiti nel repository dell'app. La pubblicazione GitHub Pages richiede una verifica separata dell'esecuzione del workflow e dell'URL pubblico.
+
+
+## Ripristino temi e copertine
+
+- Tema chiaro/scuro presente nelle 24 pagine, inclusa la scelta iniziale della lingua.
+- Preferenza di sistema, scelta manuale persistente, navigazione IT/EN e cambio del tema di sistema controllati.
+- Funzionamento del selettore verificato anche con localStorage bloccato.
+- 96 controlli di pagina: 24 pagine × 2 temi × 2 viewport (1440 e 390 pixel).
+- Nessun errore JavaScript, richiesta esterna, errore HTTP o overflow orizzontale durante i controlli.
+- Quattro copertine originali, otto asset WebP responsive; caricamento verificato negli otto articoli.
+- Metadati Open Graph degli articoli verificati con la relativa copertina.
+- Revisione visiva di home, taccuino e articolo nei due temi e nei due viewport.
+- I corpi degli articoli sono invariati: restano tutti sopra 4.000 parole.

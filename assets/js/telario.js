@@ -1,3 +1,27 @@
+// Theme controls use the same preference as the original Nesso template.
+const themeButtons = document.querySelectorAll("[data-theme-toggle]");
+function refreshThemeButtons() {
+  const dark = document.documentElement.classList.contains("dark");
+  themeButtons.forEach((button) => {
+    button.hidden = false;
+    button.setAttribute("aria-pressed", String(dark));
+    button.setAttribute(
+      "aria-label",
+      dark ? button.dataset.labelLight : button.dataset.labelDark,
+    );
+    button.title = button.getAttribute("aria-label");
+  });
+}
+themeButtons.forEach((button) =>
+  button.addEventListener("click", () => {
+    window.TelarioTheme?.apply(
+      document.documentElement.classList.contains("dark") ? "light" : "dark",
+      true,
+    );
+  }),
+);
+document.addEventListener("telario-theme-change", refreshThemeButtons);
+refreshThemeButtons();
 // Adapted from the Nesso template: responsive menu and progressive scroll reveal.
 const toggle = document.querySelector(".menu-toggle");
 const menu = document.querySelector("#site-menu");

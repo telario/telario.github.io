@@ -8,6 +8,9 @@ author: "Antonio Trento"
 date: "2026-10-23 09:00:00 +0200"
 permalink: "/en/blog/the-question-mark/"
 alt: "/it/blog/il-punto-interrogativo/"
+image: /assets/images/blog/icons-1600.webp
+image_small: /assets/images/blog/icons-800.webp
+image_alt: "An icon letterpress drawer with its missing piece ready to fit."
 ---
 
 The file opens, screens appear, and the arrows seem to be in place. Then you notice little dashed boxes containing question marks. They are not a creative decision made by your boss. They are the editor saying, “I found an icon, but I do not know how to draw it yet.” A reasonable statement expressed through a graphic that looks vaguely like a much more serious problem.

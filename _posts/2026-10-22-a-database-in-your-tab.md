@@ -8,6 +8,9 @@ author: "Antonio Trento"
 date: "2026-10-22 09:00:00 +0200"
 permalink: "/en/blog/a-database-in-your-tab/"
 alt: "/it/blog/un-database-nella-scheda/"
+image: /assets/images/blog/local-1600.webp
+image_small: /assets/images/blog/local-800.webp
+image_alt: "A database and workbench contained inside a browser window."
 ---
 
 Opening an application in a browser does not tell you where its work happens. It might be the interface of a remote service, a static document with a few interactions, or a program executing most of its logic on your machine. To understand what happens to files, follow the data rather than the shape of the window.

@@ -8,6 +8,9 @@ author: "Antonio Trento"
 date: "2026-10-21 09:00:00 +0200"
 permalink: "/it/blog/il-png-arriva-dopo/"
 alt: "/en/blog/the-png-will-follow/"
+image: /assets/images/blog/handoff-1600.webp
+image_small: /assets/images/blog/handoff-800.webp
+image_alt: "Un ponte di carta collega un progetto chiuso a una schermata finalmente accessibile."
 ---
 
 Il messaggio, in genere, è molto rassicurante: «Ti ho mandato il mockup». L’allegato esiste, il nome sembra quello corretto, la scadenza è confermata. Tutto suggerisce che il lavoro possa iniziare. Poi fai doppio clic e scopri che il passaggio di consegne contiene un piccolo buco: chi ha preparato il progetto possiede lo strumento per aprirlo; tu possiedi soprattutto l’urgenza di capire che cosa rappresenta.

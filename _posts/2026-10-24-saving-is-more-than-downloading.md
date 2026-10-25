@@ -8,6 +8,9 @@ author: "Antonio Trento"
 date: "2026-10-24 09:00:00 +0200"
 permalink: "/en/blog/saving-is-more-than-downloading/"
 alt: "/it/blog/salvare-non-e-solo-scaricare/"
+image: /assets/images/blog/saving-1600.webp
+image_small: /assets/images/blog/saving-800.webp
+image_alt: "A protected original beside a verified working copy."
 ---
 
 The Save button sounds like a simple promise. You changed something, pressed it, and received a file. In practice, the word contains at least three questions: does the result preserve the data, is its format consistent, and will the receiving application interpret the changes correctly? A successful download answers only the most visible part. The browser notification is reassuring, but it has not read every intention of the original editor.

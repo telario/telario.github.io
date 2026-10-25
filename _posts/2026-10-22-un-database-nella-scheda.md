@@ -8,6 +8,9 @@ author: "Antonio Trento"
 date: "2026-10-22 09:00:00 +0200"
 permalink: "/it/blog/un-database-nella-scheda/"
 alt: "/en/blog/a-database-in-your-tab/"
+image: /assets/images/blog/local-1600.webp
+image_small: /assets/images/blog/local-800.webp
+image_alt: "Un database e un banco di lavoro racchiusi dentro una finestra del browser."
 ---
 
 Il fatto che un’app si apra nel browser non dice ancora dove lavori. Può essere l’interfaccia di un servizio remoto, un documento statico con qualche interazione o un programma che esegue quasi tutta la logica sulla macchina dell’utente. Per capire che cosa succede ai file bisogna seguire il percorso dei dati, non fermarsi alla forma della finestra.

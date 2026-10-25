@@ -8,6 +8,9 @@ author: "Antonio Trento"
 date: "2026-10-23 09:00:00 +0200"
 permalink: "/it/blog/il-punto-interrogativo/"
 alt: "/en/blog/the-question-mark/"
+image: /assets/images/blog/icons-1600.webp
+image_small: /assets/images/blog/icons-800.webp
+image_alt: "Un cassetto tipografico di icone, con il tassello mancante pronto a trovare posto."
 ---
 
 Il file si apre, le schermate compaiono, le frecce sembrano al loro posto. Poi noti piccoli riquadri tratteggiati con un punto interrogativo. Non sono una scelta creativa del tuo capo. Sono il modo in cui l’editor dice: «Ho trovato un’icona, ma non so ancora disegnarla». Una frase molto ragionevole, tradotta in una grafica che somiglia vagamente a un problema più grave.

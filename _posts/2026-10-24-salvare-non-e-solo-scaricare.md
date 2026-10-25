@@ -8,6 +8,9 @@ author: "Antonio Trento"
 date: "2026-10-24 09:00:00 +0200"
 permalink: "/it/blog/salvare-non-e-solo-scaricare/"
 alt: "/en/blog/saving-is-more-than-downloading/"
+image: /assets/images/blog/saving-1600.webp
+image_small: /assets/images/blog/saving-800.webp
+image_alt: "Un documento originale protetto accanto a una copia di lavoro verificata."
 ---
 
 Il pulsante «salva» sembra una promessa semplice. Hai modificato qualcosa, premi, ottieni un file. Nella pratica quella parola contiene almeno tre domande: il risultato conserva i dati, il formato è coerente e il programma che lo riceverà interpreta correttamente le modifiche? Un download riuscito risponde soltanto alla parte più visibile del percorso. La notifica del browser è rassicurante, ma non ha letto tutte le intenzioni dell’editor originale.

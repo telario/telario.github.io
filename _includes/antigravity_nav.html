@@ -2,7 +2,7 @@
 <header class="site-header" id="navbar">
  <div class="container nav-inner">
   <a class="home-link" href="/{{ page.lang }}/" aria-label="Telario — home">{% include brand-logo.html %}</a>
-  <button class="menu-toggle" aria-expanded="false" aria-controls="site-menu" aria-label="{% if page.lang == 'en' %}Open navigation{% else %}Apri navigazione{% endif %}"><span></span><span></span></button>
+  <div class="nav-controls">{% include theme-toggle.html %}<button class="menu-toggle" aria-expanded="false" aria-controls="site-menu" aria-label="{% if page.lang == 'en' %}Open navigation{% else %}Apri navigazione{% endif %}"><span></span><span></span></button></div>
   <nav class="nav-links" id="site-menu" aria-label="{% if page.lang == 'en' %}Main navigation{% else %}Navigazione principale{% endif %}">
    {% for item in nav %}<a {% if item.cta %}class="button button-small"{% endif %} href="{{ item.url | relative_url }}" {% if page.url == item.url %}aria-current="page"{% endif %}>{{ item.title }}</a>{% endfor %}
    <span class="language-switch"><a href="{{ page.alt | default: '/en/' | relative_url }}" lang="{% if page.lang == 'en' %}it{% else %}en{% endif %}" aria-label="{% if page.lang == 'en' %}Leggi in italiano{% else %}Read in English{% endif %}">{% if page.lang == 'en' %}IT{% else %}EN{% endif %} ↗</a></span>

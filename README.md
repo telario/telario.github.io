@@ -34,6 +34,12 @@ Home, origine personale, funzionamento, compatibilità, avvio, taccuino e privac
 
 Il sito descrive l'app; non ospita l'editor e non offre upload di documenti. Il codice non aggiunge analytics, cookie di profilazione, moduli o dipendenze CDN. La pagina privacy distingue sito e hosting dall'elaborazione locale dell'editor.
 
+## Temi e copertine
+
+Il selettore chiaro/scuro è presente su tutte le pagine, anche nella scelta lingua iniziale. Usa la preferenza di sistema al primo accesso e conserva la scelta esplicita nel localStorage, con la chiave `theme` già usata dal template Nesso. Lo script iniziale applica il tema prima dei CSS. Il comando resta disponibile con storage bloccato.
+
+Quattro copertine editoriali originali sono condivise dalle coppie linguistiche: passaggio di consegne, architettura locale, icone e salvataggio. I file sono in `assets/images/blog/`, WebP a 1600 e 800 pixel; i testi alternativi sono localizzati nel front matter. Gli articoli usano la propria copertina anche nei metadati Open Graph e Twitter. Metodo e prompt completi: `docs/blog-cover-prompts.json` (strumento integrato image_gen).
+
 ## Template e branding
 
 Base: il template Jekyll locale di `nessocrm.github.io`, adattato a Telario nelle strutture di layout, navigazione, footer, SEO e articoli. I file selezionati e gli hash della base sono registrati in `docs/template-origin.json`. Il repository Nesso non viene modificato.
