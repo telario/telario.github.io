@@ -38,3 +38,14 @@ I test del sito verificano contenuti e navigazione, non certificano la compatibi
 - Metadati Open Graph degli articoli verificati con la relativa copertina.
 - Revisione visiva di home, taccuino e articolo nei due temi e nei due viewport.
 - I corpi degli articoli sono invariati: restano tutti sopra 4.000 parole.
+
+
+## Prova pubblica senza login
+
+- Dominio applicazione: https://telario.antoniotrento.net, separato dal sito GitHub Pages.
+- Healthcheck locale e pubblico verificati dopo il riavvio del container.
+- Demo, modifica dei testi ed esportazioni SVG/PNG verificate in una sessione browser anonima sul dominio pubblico.
+- Nuova scheda indipendente e nessuna richiesta di scrittura del documento durante la prova.
+- Nessun errore JavaScript osservato.
+- Pulsanti di prova pubblica e alternative locali presenti in italiano e inglese.
+- Dettagli e limite dell’avvio dopo login Windows in `docs/ONLINE-APP.md`.

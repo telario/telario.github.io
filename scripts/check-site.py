@@ -55,6 +55,9 @@ for p in sorted((ROOT/'_posts').glob('*.md')):
     if not re.search(r'^image: /assets/images/blog/',front,re.M) or 'image_alt:' not in front:errors.append(f'{p.name}: missing cover metadata')
     if words<4000:errors.append(f'{p.name}: {words} words, minimum 4000')
 if languages!=Counter({'it':4,'en':4}):errors.append(f'Expected 4 posts per language: {languages}')
+for lang in ['it','en']:
+    home=(SITE/lang/'index.html').read_text(encoding='utf-8')
+    if 'https://telario.antoniotrento.net' not in home:errors.append(f'{lang}: missing public trial link')
 for name in ['feed.xml','sitemap.xml','robots.txt','assets/brand/social.png']:
     if not (SITE/name).is_file():errors.append(f'Missing generated asset {name}')
 print(json.dumps({'pages':len(pages),'article_words':counts,'errors':errors},ensure_ascii=False,indent=2))

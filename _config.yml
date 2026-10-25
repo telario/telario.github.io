@@ -8,6 +8,7 @@ author:
   url: https://antoniotrento.net/
 repository: telario/telario.github.io
 app_repository: https://github.com/telario/telario
+app_url: https://telario.antoniotrento.net
 og_image: /assets/brand/social.png
 markdown: kramdown
 highlighter: rouge

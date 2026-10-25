@@ -32,7 +32,7 @@ Il controllo verifica link e ancore interne, backlink autore senza nofollow, lin
 
 Home, origine personale, funzionamento, compatibilità, avvio, taccuino e privacy, ciascuno in italiano e inglese. Gli articoli trattano passaggio di consegne, architettura locale, icone aperte e salvataggio sperimentale. Le coppie linguistiche sono collegate con `alt` e `hreflang`.
 
-Il sito descrive l'app; non ospita l'editor e non offre upload di documenti. Il codice non aggiunge analytics, cookie di profilazione, moduli o dipendenze CDN. La pagina privacy distingue sito e hosting dall'elaborazione locale dell'editor.
+Il sito descrive l’app e collega la prova pubblica senza login su https://telario.antoniotrento.net, configurata in `app_url`. L’editor è servito separatamente tramite Cloudflare Tunnel; GitHub Pages serve soltanto il sito. Nessuna delle due pagine offre un servizio di upload dei documenti: il contenuto selezionato viene elaborato nel browser. Il codice non aggiunge analytics, cookie di profilazione, moduli o dipendenze CDN. La pagina privacy distingue sito e hosting dall'elaborazione locale dell'editor.
 
 ## Temi e copertine
 
