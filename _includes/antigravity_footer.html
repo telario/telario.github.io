@@ -1,0 +1,8 @@
+<footer class="site-footer">
+ <div class="container footer-top">
+  <div><a href="/{{ page.lang }}/"><img class="brand-logo" src="/assets/brand/logo-white.svg" alt="Telario" width="210" height="64" loading="lazy"></a><p>{% if page.lang == 'en' %}A small tool.<br>A very specific Monday morning problem.{% else %}Un piccolo strumento.<br>Un problema molto preciso del lunedì mattina.{% endif %}</p></div>
+  <div><span class="eyebrow">{% if page.lang == 'en' %}Built to get unstuck{% else %}Fatto per sbloccarsi{% endif %}</span><a href="{{ site.app_repository }}">{% if page.lang == 'en' %}Code & documentation{% else %}Codice e documentazione{% endif %} ↗</a><a href="{{ site.app_repository }}/issues">{% if page.lang == 'en' %}Report an issue{% else %}Segnala un problema{% endif %} ↗</a><a href="/{% if page.lang == 'en' %}en/privacy{% else %}it/privacy{% endif %}/">Privacy</a><a href="/feed.xml">RSS / Atom</a></div>
+  <div class="author-note"><span class="eyebrow">{% if page.lang == 'en' %}Personal project{% else %}Progetto personale{% endif %}</span><p>{% if page.lang == 'en' %}Designed and developed by{% else %}Ideato e sviluppato da{% endif %}<br><a href="https://antoniotrento.net/" rel="author">Antonio Trento ↗</a></p><p>{% if page.lang == 'en' %}Because waiting for the PNG is not a development methodology.{% else %}Perché aspettare il PNG non è una metodologia di sviluppo.{% endif %}</p></div>
+ </div>
+ <div class="container footer-bottom"><span>© {{ site.time | date: '%Y' }} Telario</span><span>{% if page.lang == 'en' %}Independent project. Not affiliated with Balsamiq. Experimental .bmpr saving.{% else %}Progetto indipendente, non affiliato a Balsamiq. Salvataggio .bmpr sperimentale.{% endif %}</span></div>
+</footer>

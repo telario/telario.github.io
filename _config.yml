@@ -1,0 +1,31 @@
+title: Telario
+description: "Il mockup c’è. La licenza no. Apri, esplora e modifica file .bmpr nel browser con Telario, un progetto personale di Antonio Trento."
+url: https://telario.github.io
+baseurl: ""
+locale: it_IT
+author:
+  name: Antonio Trento
+  url: https://antoniotrento.net/
+repository: telario/telario.github.io
+app_repository: https://github.com/telario/telario
+og_image: /assets/brand/social.png
+markdown: kramdown
+highlighter: rouge
+permalink: /:categories/:title/
+future: false
+timezone: Europe/Rome
+plugins:
+  - jekyll-feed
+  - jekyll-sitemap
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+      lang: it
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+exclude: [Gemfile, Gemfile.lock, README.md, Dockerfile, compose.yaml, scripts, docs, vendor, .bundle, .github]

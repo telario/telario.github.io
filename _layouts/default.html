@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="{{ page.lang | default: 'it' }}">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title | escape }} · Telario</title>
+  {% include seo.html %}
+  <meta name="theme-color" content="#173D4D">
+  <link rel="icon" type="image/svg+xml" href="{{ '/assets/brand/mark.svg' | relative_url }}">
+  <link rel="icon" href="{{ '/assets/brand/favicon.ico' | relative_url }}">
+  <link rel="apple-touch-icon" href="{{ '/assets/brand/apple-touch-icon.png' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/telario.css' | relative_url }}">
+  <script src="{{ '/assets/js/telario.js' | relative_url }}" defer></script>
+  <noscript><style>@media(max-width:850px){.menu-toggle{display:none}.nav-inner{height:auto;min-height:74px;flex-wrap:wrap;padding-block:12px}.nav-links{display:flex;position:static;width:100%;max-height:none;border:0;padding:5px 0}.nav-links a{padding:6px 0}}</style></noscript>
+</head>
+<body>
+  <a class="skip-link" href="#main">{% if page.lang == 'en' %}Skip to content{% else %}Vai al contenuto{% endif %}</a>
+  {% include antigravity_nav.html %}
+  <main id="main">{{ content }}</main>
+  {% include antigravity_footer.html %}
+</body>
+</html>

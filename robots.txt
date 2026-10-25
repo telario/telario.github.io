@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://telario.github.io/sitemap.xml

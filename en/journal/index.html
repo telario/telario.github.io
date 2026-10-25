@@ -1,0 +1,7 @@
+---
+title: "The Telario journal"
+description: "Stories and technical guides about mockups, .bmpr, local processing, open icons and saving."
+lang: en
+alt: /it/taccuino/
+---
+<header class="page-hero"><div class="page-hero__goldline"></div><div class="container"><span class="eyebrow">05 / JOURNAL</span><h1>Notes from<br>a file that finally opens.</h1><p class="lede">Four long reads: handoffs, local architecture, icons, and saving. With the details a tagline cannot hold.</p></div></header><section class="section"><div class="container journal-grid">{% assign posts = site.posts | where: 'lang', page.lang | sort: 'chapter' %}{% for post in posts %}<a class="card" href="{{ post.url }}"><span class="card-number">0{{ post.chapter }} / {{ post.date | date: '%d.%m.%Y' }}</span><h2>{{ post.title }}</h2><p>{{ post.description }}</p><span class="text-link">Read the article ↗</span></a>{% endfor %}</div></section>

@@ -1,0 +1,15 @@
+---
+layout: default
+---
+<article>
+ <header class="page-hero article-hero"><div class="container narrow">
+  <a class="eyebrow" href="/{% if page.lang == 'en' %}en/journal{% else %}it/taccuino{% endif %}/">← {% if page.lang == 'en' %}The journal{% else %}Il taccuino{% endif %}</a>
+  <p class="article-meta">{{ page.date | date: '%d.%m.%Y' }} / Antonio Trento / {% assign words = content | number_of_words %}{{ words | divided_by: 200 | at_least: 1 }} min</p>
+  <h1>{{ page.title }}</h1><p class="lede">{{ page.description }}</p>
+ </div></header>
+ <div class="article-grid container">
+  <aside class="article-aside"><span class="eyebrow">{% if page.lang == 'en' %}Field notes / {{ page.chapter }}{% else %}Appunti sul campo / {{ page.chapter }}{% endif %}</span><p>{% if page.lang == 'en' %}Real constraints. Verifiable behaviour. A little less waiting.{% else %}Vincoli reali. Comportamenti verificabili. Un po’ meno attesa.{% endif %}</p><a href="{{ page.alt }}">{% if page.lang == 'en' %}Leggi in italiano ↗{% else %}Read in English ↗{% endif %}</a><a href="{{ site.app_repository }}">GitHub ↗</a><details class="article-toc" hidden><summary>{% if page.lang == 'en' %}In this article{% else %}In questo articolo{% endif %}</summary><nav aria-label="{% if page.lang == 'en' %}Article contents{% else %}Indice dell’articolo{% endif %}"></nav></details></aside>
+  <div class="prose">{{ content }}</div>
+ </div>
+ <section class="section related"><div class="container"><span class="eyebrow">{% if page.lang == 'en' %}Keep reading{% else %}Continua a leggere{% endif %}</span><div class="cards">{% assign posts = site.posts | where: 'lang', page.lang %}{% for post in posts %}{% unless post.url == page.url %}<a class="card" href="{{ post.url }}"><span class="card-number">0{{ post.chapter }}</span><h2>{{ post.title }}</h2><p>{{ post.description }}</p><span class="text-link">{% if page.lang == 'en' %}Read the article{% else %}Leggi l’articolo{% endif %} ↗</span></a>{% endunless %}{% endfor %}</div></div></section>
+</article>

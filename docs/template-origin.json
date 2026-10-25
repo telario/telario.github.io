@@ -1,0 +1,13 @@
+{
+  "source": "nessocrm.github.io (local template)",
+  "copied_files_sha256": {
+    "_layouts/default.html": "e666c2e3ef83739fea1bc775fc2b2dcee3f0b62612ad1087429af47e4f6d808f",
+    "_layouts/post.html": "6b9fd12da5907b170429bf075207cb393abe5adbc74b0205ca992ffcf8fb9a61",
+    "_includes/seo.html": "dab40b87d334f8152083a5b0c7f065265a761834f92b5c507311eacd20323cdd",
+    "_includes/antigravity_nav.html": "54b7178d594eeba0f521c455b360eb3600367d1734889db040114f6804610727",
+    "_includes/antigravity_footer.html": "0653078ad4ebbc7948258a8e6f4c13840376df2b2107af8bae3512c9dcb52b4d",
+    "_includes/brand-logo.html": "0a6fbb61481454b53217cefbd1f2528bfc72179978beb656c500e0c147bd3230",
+    "Gemfile": "1ad3449158b11276e8de56d5c49525b5d386f81f8421cb8ab59c12c6d5d8c678"
+  },
+  "adaptation": "Jekyll layouts, navigation, footer, SEO and post structure rewritten for Telario. No source files modified."
+}

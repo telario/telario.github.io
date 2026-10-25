@@ -1,0 +1,12 @@
+it:
+  - {title: "Perché esiste", url: /it/perche-esiste/}
+  - {title: "Come funziona", url: /it/come-funziona/}
+  - {title: "Compatibilità", url: /it/compatibilita/}
+  - {title: "Taccuino", url: /it/taccuino/}
+  - {title: "Avvia Telario ↗", url: /it/inizia/, cta: true}
+en:
+  - {title: "Why it exists", url: /en/why-it-exists/}
+  - {title: "How it works", url: /en/how-it-works/}
+  - {title: "Compatibility", url: /en/compatibility/}
+  - {title: "Journal", url: /en/journal/}
+  - {title: "Run Telario ↗", url: /en/get-started/, cta: true}

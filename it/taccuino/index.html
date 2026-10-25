@@ -1,0 +1,7 @@
+---
+title: "Il taccuino di Telario"
+description: "Storie e guide tecniche su mockup, .bmpr, elaborazione locale, icone aperte e salvataggio."
+lang: it
+alt: /en/journal/
+---
+<header class="page-hero"><div class="page-hero__goldline"></div><div class="container"><span class="eyebrow">05 / TACCUINO</span><h1>Appunti da<br>un file finalmente aperto.</h1><p class="lede">Quattro approfondimenti: il passaggio di consegne, l’architettura locale, le icone e il salvataggio. Con i dettagli che una tagline non può contenere.</p></div></header><section class="section"><div class="container journal-grid">{% assign posts = site.posts | where: 'lang', page.lang | sort: 'chapter' %}{% for post in posts %}<a class="card" href="{{ post.url }}"><span class="card-number">0{{ post.chapter }} / {{ post.date | date: '%d.%m.%Y' }}</span><h2>{{ post.title }}</h2><p>{{ post.description }}</p><span class="text-link">Leggi l’articolo ↗</span></a>{% endfor %}</div></section>
