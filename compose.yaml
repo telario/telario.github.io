@@ -1,3 +1,4 @@
+name: telario-site
 services:
   site:
     build: .
