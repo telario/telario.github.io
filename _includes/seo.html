@@ -10,6 +10,13 @@
 <meta property="og:type" content="{% if page.layout == 'post' %}article{% else %}website{% endif %}">
 <meta property="og:locale" content="{% if page.lang == 'en' %}en_GB{% else %}it_IT{% endif %}">
 <meta property="og:image" content="{{ page.image | default: site.og_image | absolute_url }}">
+{%- unless page.image %}
+<meta property="og:image:secure_url" content="{{ page.image | default: site.og_image | absolute_url }}">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Telario">
+{%- endunless %}
 {% if page.image %}<meta property="og:image:alt" content="{{ page.image_alt | escape }}"><meta name="twitter:image:alt" content="{{ page.image_alt | escape }}">{% endif %}
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{{ page.title | escape }} · Telario">
